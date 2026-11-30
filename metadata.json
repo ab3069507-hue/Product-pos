@@ -1,0 +1,6 @@
+{
+  "name": "الميزان - نظام المنتجات ونقطة البيع والخزنة",
+  "description": "نظام متكامل لإدارة المنتجات والباركود ونقطة البيع مع طباعة الباركود وتنزيل الفواتير PDF وExcel وإدارة الخزنة والمشتريات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
